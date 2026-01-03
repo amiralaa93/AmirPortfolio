@@ -11,15 +11,13 @@ export function Hero() {
           Hi! My name is Amir
         </p>
 
-        <h1
-          className="
-          text-5xl sm:text-6xl md:text-7xl lg:text-9xl xl:text-9xl 
-          font-bold text-center text-white relative z-20 mb-7 shadow-2xl 
-          max-w-xl md:max-w-2xl lg:max-w-4xl px-4 break-words
-        "
-      >
-        Software QA Engineer
-      </h1>
+        <h1 className="
+  text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl
+  font-bold text-center text-white relative z-20 mb-7 
+  max-w-full px-4 mx-auto leading-tight
+">
+  Software QA Engineer 
+</h1>
 
         <div className="w-[70rem] h-46 relative">
           <div className="absolute inset-x-20 top-0 bg-gradient-to-r from-transparent via-[#ccabff] to-transparent h-[4px] w-3/4 blur-sm" />

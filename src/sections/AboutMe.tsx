@@ -4,9 +4,9 @@ import { CardSpotlight } from "@/components/ui/card-spotlight";
 const AboutMe = () => {
   return (
     <section id="aboutme" className="w-full py-20">
-      <h1 className="text-5xl md:text-6xl font-semibold leading-tight">
-              About Me
-            </h1>
+      <h1 className="text-4xl md:text-5xl font-bold text-white mb-8 md:mb-12 ml-12 sm:ml-16 md:ml-24 lg:ml-32 xl:ml-40">
+        About <span className="text-blue-400">Me</span>
+      </h1>
       <div className="my-20 flex flex-col lg:flex-row items-center justify-center w-full gap-6">
         <div className="relative inline-flex overflow-hidden rounded-[2.5rem] p-[1px] max-w-sm w-full">
           <span
@@ -17,7 +17,7 @@ const AboutMe = () => {
             <div>
               <AceternityIcon order="Who I Am" />
               <h3 className="text-2xl font-semibold relative z-20 mt-8 text-white mb-4">
-              Senior Software QA Engineer @ Amadeus
+                Senior Software QA Engineer @ Amadeus
               </h3>
               <p className="text-gray-400 relative z-20 text-base leading-relaxed">
                 I am a Senior Software QA Engineer with hands-on experience designing
