@@ -40,8 +40,8 @@ export function Hero() {
         </div>
 
         <div className="flex flex-col items-center justify-center gap-8 sm:flex-col md:flex-row lg:flex-row xl:flex-row ">
-          <button
-            className="
+        <button
+  className="
     flex items-center justify-center gap-2
     w-full md:w-auto
     rounded-md
@@ -53,12 +53,12 @@ export function Hero() {
     hover:shadow-[0_0_10px_rgba(255,255,255,0.1)]
     transition-all duration-300
   "
-            onClick={() => window.scrollTo({ top: 1700, behavior: "smooth" })}
-          >
-            See my Work
-          </button>
-          <button
-            className="
+  onClick={() => window.scrollTo({ top: 1700, behavior: "smooth" })}
+>
+  See my Work
+</button>
+<button
+  className="
     flex items-center justify-center gap-2
     w-[360px] sm:w-[500px]
     md:w-auto
@@ -69,10 +69,10 @@ export function Hero() {
     cursor-pointer
     transition-all duration-300
   "
-            onClick={() => window.scrollTo({ top: 7600, behavior: 'smooth' })}
-          >
-            Get in Touch
-          </button>
+  onClick={() => window.scrollTo({ top: 7600, behavior: 'smooth' })}
+>
+  Get in Touch
+</button>
         </div>
       </div>
     </section>
