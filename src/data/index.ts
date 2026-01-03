@@ -113,7 +113,7 @@ export const projects = {
     },
     {
       name: "Jmeter",
-      icon: "Jmeterlogo.svg",
+      icon: "JMeterlogo.svg",
       color: "#FFFFFF"
     },
     {
@@ -148,7 +148,7 @@ export const projects = {
     },
     {
       name: "TestRail",
-      icon: "TestRail.svg",
+      icon: "Testrail.svg",
       color: "#2496ED"
     }
   ];
